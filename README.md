@@ -40,6 +40,16 @@ Ordinea urmează fazele proiectului. Marchează un punct drept finalizat după c
   - [ ] Validează gateway-urile în sandbox, descărcarea fișierelor reale, abonamentele unde sunt folosite, cache-ul și Core Web Vitals în teren.
   - [ ] Exersează restaurarea completă pe staging și aprobă checklistul de lansare.
 
+## Produs Tesla Model X · 29 noiembrie 2026
+
+- [x] Publicat prin administrarea WooCommerce: [Coroană dințată reductor ușă Tesla Model X](https://zion3d.ro/product/tesla-model-x-coroana-dintata-reductor-usa-1045351-00-h/), produs fizic simplu, **299 lei**, fără promoție, SKU `Z3D-TSLA-MX-1045351H-RG46`, în stoc fără urmărire cantitativă.
+- [x] Clasificare în **Magazin 3D**, categoria auto existentă și subcategoria nouă **Tesla**; 12 etichete, șase atribute tehnice și informații native Zion pentru compatibilitate, beneficii și FAQ.
+- [x] Imagine principală cu piesa marcată și șase fotografii originale în galerie, cu texte alternative. Descriere editorială și CTA pentru confirmarea compatibilității, folosind stilurile existente.
+- [x] Titlu SEO, descriere de **148 caractere**, canonical și imagine de share verificate. Produsul, categoria și cele șapte imagini sunt accesibile anonim cu **HTTP 200**.
+- [x] Carusel verificat pentru toate cele șapte imagini; pagina publică verificată la **390/768/1024/1440 px**, fără overflow orizontal.
+
+Detalii și limitele verificării: [publicarea produsului Tesla](docs/product-tesla-model-x-2026-11-29.md). Publicarea este editorială; componentele distribuite rămân **1.1.49**.
+
 ## Header fără spațiu gol la închiderea noutăților · 1.1.49
 
 - [x] Meniul sticky nu mai rezervă 46 px pentru bara WordPress după ce aceasta a ieșit din ecran pe mobil. Pentru vizitatori, poziția implicită este zero; doar utilizatorii cu bara de administrare primesc offsetul corespunzător.
