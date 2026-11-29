@@ -4,11 +4,11 @@ Temă WordPress bazată pe blocuri, cu identitatea Zion 3D și două vitrine car
 
 ## Implementat
 
-- [x] **Zion Theme 1.1.49** cu presetări native în `theme.json` v3, homepage negru-lime, navigație responsivă și header și footer editabile.
+- [x] **Zion Theme 1.1.50** cu presetări native în `theme.json` v3, homepage negru-lime, navigație responsivă și header și footer editabile.
 - [x] **Zion Control Center** în **Aspect → Zion Theme**, cu setări globale, pe vitrină și pe produs sau pagină, plus resetare și import/export JSON.
 - [x] **Șabloane editoriale** pentru pagini, articole, jurnal, arhive, căutare și 404, cu carduri, paginare și stări fără rezultate.
 - [x] **Șabloane WooCommerce** pentru catalog, căutare de produse și pagina individuală. Arhivele de categorii, etichete și branduri folosesc layoutul catalogului, iar coșul și checkoutul folosesc șabloanele WooCommerce.
-- [x] **Zion Core 1.1.49** cu taxonomia `zion_shop`, clasificare individuală și în masă, câmpuri editoriale și interogări comune pentru colecții.
+- [x] **Zion Core 1.1.50** cu taxonomia `zion_shop`, clasificare individuală și în masă, câmpuri editoriale și interogări comune pentru colecții.
 - [x] **Vitrine configurabile separat** cu grilă sau listă, coloane responsive, Product Collection și Product Filters WooCommerce, sortare, paginare și opțiunea „Încarcă mai multe”.
 - [x] **Carduri de produs** cu un renderer comun și cinci preseturi responsive. Imaginea, badge-urile, ordinea, informațiile și acțiunile se configurează global sau pe vitrină.
 - [x] **Pagini de produs** cu preseturi Physical 3D, Software, Minimal și Premium, secțiuni reordonabile și suprascrieri per produs. Formularul, variațiile și stocul folosesc WooCommerce.
@@ -39,6 +39,22 @@ Ordinea urmează fazele proiectului. Marchează un punct drept finalizat după c
   - [ ] Rulează inventarul pe o clonă reală zion3d.ro, reconstruiește paginile dependente și validează URL-urile pe staging.
   - [ ] Validează gateway-urile în sandbox, descărcarea fișierelor reale, abonamentele unde sunt folosite, cache-ul și Core Web Vitals în teren.
   - [ ] Exersează restaurarea completă pe staging și aprobă checklistul de lansare.
+
+## Trimui Brick, ordine produse și portofele Stripe · 1.1.50
+
+- [x] Publicate două produse fizice simple, **139 lei fiecare**, în **Magazin 3D → Accesorii console printate 3D → Trimui Brick**: [Full Body 10mm](https://zion3d.ro/product/trimui-brick-carcasa-spate-full-body-10mm-fara-butoane-spate/) și [Step Back 10mm/2mm](https://zion3d.ro/product/trimui-brick-carcasa-spate-step-back-10mm-2mm-relocare-baterie/).
+- [x] Descrieri în română, comparație între variante, CTA WhatsApp, SKU-uri distincte, etichete, șase/șapte atribute native și informații Zion pentru compatibilitate, beneficii și FAQ. Fără dimensiuni, greutăți sau cantități inventate.
+- [x] Full Body: imagine principală compusă din fotografiile piesei și cinci imagini de referință în galerie, inclusiv modelul CAD etichetat explicit. Toate au texte alternative; consola nu este inclusă.
+- [ ] Fotografii proprii pentru Step Back, de adăugat ulterior conform indicației utilizatorului. Nu folosește fotografiile Full Body; share-ul folosește fallbackul reprezentativ al site-ului.
+- [x] **Tesla → Full Body → Step Back** în selecția homepage și ordinea implicită a Magazinului 3D. Se folosește `menu_order` WooCommerce, fără schimbarea datelor de publicare. Sortarea explicită după preț funcționează prin Ajax.
+- [x] Colecțiile încorporate acceptă `orderBy: "menu_order"` în blocuri și `orderby="menu_order"` în shortcode-uri, cu validare comună. Blocul „Produse noi” rămâne cronologic.
+- [x] Corectată eroarea Stripe `Button locale "ro" is not supported` pentru WooPayments 11.3.0. Limba butoanelor rapide este compatibilă, iar câmpurile cardului rămân în română. Apple Pay și Google Pay sunt afișate pe produs, coș și checkout; setările comerciale nu au fost schimbate.
+- [x] Build, WPCS, PHPUnit **61 teste / 436 aserțiuni**, integrare **279 verificări**; cele **49 de teste Playwright distincte** au trecut în verificarea inițială și reluarea suitei de șabloane după actualizarea așteptării blocului homepage. Inclusiv patru comparații vizuale existente.
+- [x] Verificare live la **390/768/1024/1440 px**, fără overflow, galerie și adăugare în coș pentru ambele produse. Checkout verificat pe desktop și mobil fără tranzacție financiară; coșul de verificare a fost golit.
+- [x] Verificare anonimă **HTTP 200** pentru produse și cele șase imagini, SEO/canonical/indexabilitate și ordine homepage/catalog. Sitemap-ul nativ include Tesla și ambele Trimui: **35 produse** în [sitemapul de produse](https://zion3d.ro/wp-sitemap-posts-product-1.xml).
+- [x] Theme/Core **1.1.50** instalate pe live după backup privat; cele **169 fișiere** coincid cu pachetele validate. README, raport și ambele ZIP-uri versionate pregătite.
+
+Detalii, surse și limite: [livrarea Trimui și corecția portofelelor 1.1.50](docs/trimui-wallet-1.1.50.md).
 
 ## Produs Tesla Model X · 29 noiembrie 2026
 

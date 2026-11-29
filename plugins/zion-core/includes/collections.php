@@ -36,6 +36,7 @@ function zion_core_collection_options( array $attributes ): ?array {
 		'limit'    => zion_core_collection_integer( $attributes['limit'] ?? null, 8, 24 ),
 		'columns'  => zion_core_collection_integer( $attributes['columns'] ?? null, 4, 5 ),
 		'paginate' => in_array( $attributes['paginate'] ?? false, array( true, '1', 'true' ), true ),
+		'order_by' => in_array( $attributes['orderBy'] ?? $attributes['orderby'] ?? 'date', array( 'date', 'menu_order' ), true ) ? ( $attributes['orderBy'] ?? $attributes['orderby'] ?? 'date' ) : 'date',
 	);
 }
 
@@ -48,11 +49,12 @@ function zion_core_collection_options( array $attributes ): ?array {
  * @return array|null Null when the mode has no valid context.
  */
 function zion_core_collection_query( string $mode, array $options, int $product_id ): ?array {
-	$query = array(
+	$manual = in_array( $mode, array( 'products', 'shop', 'featured' ), true ) && 'menu_order' === ( $options['order_by'] ?? 'date' );
+	$query  = array(
 		'postType'                 => 'product',
 		'perPage'                  => $options['limit'],
-		'orderBy'                  => 'date',
-		'order'                    => 'desc',
+		'orderBy'                  => $manual ? 'menu_order' : 'date',
+		'order'                    => $manual ? 'asc' : 'desc',
 		'inherit'                  => false,
 		'filterable'               => false,
 		'isProductCollectionBlock' => true,

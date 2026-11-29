@@ -71,13 +71,13 @@ $zion_theme_products = zion_theme_service_group(
 		'zion-home-section-head',
 		zion_theme_service_group(
 			'zion-home-heading',
-			zion_theme_service_text( '01 / NOU ÎN MAGAZINUL 3D', 0, 'zion-overview-label' ) .
+			zion_theme_service_text( '01 / SELECȚIE DIN MAGAZINUL 3D', 0, 'zion-overview-label' ) .
 			zion_theme_service_text( 'Lucruri mici. Posibilități mari.', 2 ) .
-			zion_theme_service_text( 'Cele mai noi piese, accesorii și modele din atelier. Alege un produs și descoperă detaliile care îl fac potrivit pentru tine.' )
+			zion_theme_service_text( 'Piese, accesorii și modele selectate din atelier. Alege un produs și descoperă detaliile care îl fac potrivit pentru tine.' )
 		) .
 		zion_theme_service_buttons( array( 'Tot magazinul 3D ↗' => zion_theme_shop_url( 'magazin-3d' ) ) )
 	) .
-	'<!-- wp:zion/new-arrivals {"shop":"3d","limit":6,"columns":3} /-->',
+	'<!-- wp:zion/products-by-shop {"shop":"3d","limit":6,"columns":3,"orderBy":"menu_order"} /-->',
 	'magazine'
 );
 

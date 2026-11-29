@@ -28,6 +28,13 @@
 			number('limit', 'Produse pe pagină', 8, 24),
 			number('columns', 'Coloane desktop', 4, 5)
 		];
+		if (['products', 'shop', 'featured'].includes(mode)) {
+			fields.push(h(SelectControl, {
+				key: 'orderBy', label: 'Ordinea produselor', value: attributes.orderBy ?? 'date',
+				options: [{ label: 'Cele mai noi', value: 'date' }, { label: 'Ordinea manuală WooCommerce', value: 'menu_order' }],
+				onChange: orderBy => setAttributes({ orderBy })
+			}));
+		}
 		if (mode === 'related') {
 			fields.push(number('productId', 'ID produs de referință, opțional', '', 2147483647));
 		} else {

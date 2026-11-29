@@ -53,6 +53,10 @@ function zion_theme_register_library(): void {
 				'columns'   => array( 'type' => 'integer' ),
 				'paginate'  => array( 'type' => 'boolean' ),
 				'productId' => array( 'type' => 'integer' ),
+				'orderBy'   => array(
+					'type' => 'string',
+					'enum' => array( 'date', 'menu_order' ),
+				),
 			),
 		};
 		$editor[ $slug ] = array(

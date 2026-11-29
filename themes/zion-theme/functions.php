@@ -19,6 +19,7 @@ require_once __DIR__ . '/includes/checkout-design.php';
 require_once __DIR__ . '/includes/account-design.php';
 require_once __DIR__ . '/includes/filter-labels.php';
 require_once __DIR__ . '/includes/commerce-translations.php';
+require_once __DIR__ . '/includes/wallet-locale.php';
 require_once __DIR__ . '/includes/component-library.php';
 require_once __DIR__ . '/includes/services.php';
 require_once __DIR__ . '/includes/service-landings.php';

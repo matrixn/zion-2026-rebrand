@@ -105,7 +105,7 @@ test('Site Editor opens the theme templates and template parts as native blocks'
       await expect(canvas.locator(`${scope}[data-type="${block}"]`).first()).toBeVisible({ timeout: 15_000 });
       if (slug === 'front-page') {
         await expect(canvas.locator('.zion-home-service').first()).toBeVisible();
-        await expect(canvas.locator('[data-type="zion/new-arrivals"]').first()).toBeVisible();
+        await expect(canvas.locator('[data-type="zion/products-by-shop"]').first()).toBeVisible();
       }
       await expect(canvas.getByText('This block contains unexpected or invalid content.')).toHaveCount(0);
     });

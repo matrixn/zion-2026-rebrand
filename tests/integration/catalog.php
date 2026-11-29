@@ -141,6 +141,8 @@ require __DIR__ . '/studio.php';
 require __DIR__ . '/customer-location.php';
 require __DIR__ . '/seo.php';
 require __DIR__ . '/sameday-translations.php';
+require __DIR__ . '/wallet-locale.php';
+require __DIR__ . '/collection-order.php';
 require __DIR__ . '/empty-cart.php';
 require __DIR__ . '/announcements.php';
 require __DIR__ . '/pulse.php';
