@@ -4,11 +4,11 @@ Temă WordPress bazată pe blocuri, cu identitatea Zion 3D și două vitrine car
 
 ## Implementat
 
-- [x] **Zion Theme 1.1.50** cu presetări native în `theme.json` v3, homepage negru-lime, navigație responsivă și header și footer editabile.
+- [x] **Zion Theme 1.1.51** cu presetări native în `theme.json` v3, homepage negru-lime, navigație responsivă și header și footer editabile.
 - [x] **Zion Control Center** în **Aspect → Zion Theme**, cu setări globale, pe vitrină și pe produs sau pagină, plus resetare și import/export JSON.
 - [x] **Șabloane editoriale** pentru pagini, articole, jurnal, arhive, căutare și 404, cu carduri, paginare și stări fără rezultate.
 - [x] **Șabloane WooCommerce** pentru catalog, căutare de produse și pagina individuală. Arhivele de categorii, etichete și branduri folosesc layoutul catalogului, iar coșul și checkoutul folosesc șabloanele WooCommerce.
-- [x] **Zion Core 1.1.50** cu taxonomia `zion_shop`, clasificare individuală și în masă, câmpuri editoriale și interogări comune pentru colecții.
+- [x] **Zion Core 1.1.51** cu taxonomia `zion_shop`, clasificare individuală și în masă, câmpuri editoriale și interogări comune pentru colecții.
 - [x] **Vitrine configurabile separat** cu grilă sau listă, coloane responsive, Product Collection și Product Filters WooCommerce, sortare, paginare și opțiunea „Încarcă mai multe”.
 - [x] **Carduri de produs** cu un renderer comun și cinci preseturi responsive. Imaginea, badge-urile, ordinea, informațiile și acțiunile se configurează global sau pe vitrină.
 - [x] **Pagini de produs** cu preseturi Physical 3D, Software, Minimal și Premium, secțiuni reordonabile și suprascrieri per produs. Formularul, variațiile și stocul folosesc WooCommerce.
@@ -39,6 +39,18 @@ Ordinea urmează fazele proiectului. Marchează un punct drept finalizat după c
   - [ ] Rulează inventarul pe o clonă reală zion3d.ro, reconstruiește paginile dependente și validează URL-urile pe staging.
   - [ ] Validează gateway-urile în sandbox, descărcarea fișierelor reale, abonamentele unde sunt folosite, cache-ul și Core Web Vitals în teren.
   - [ ] Exersează restaurarea completă pe staging și aprobă checklistul de lansare.
+
+## Express Checkout după contactul verificat · 1.1.51
+
+- [x] Zona Apple Pay / Google Pay apare după informațiile de contact și verificarea e-mailului, înaintea adresei de livrare și a restului formularului.
+- [x] Acoperă atât blocul expres salvat în WordPress, cât și containerul adăugat automat de WooCommerce la inițializare. Textul nativ „Sau continuă mai jos” precedă acum formularul rămas.
+- [x] Flux CSS limitat la formularul Zion; fără clonarea sau mutarea iframe-urilor de plată, fără schimbarea setărilor comerciantului sau a protecției Zion Guard.
+- [x] Ordinea vizuală și navigarea cu Tab sunt sincronizate prin `reading-flow: flex-visual` în browserele care implementează proprietatea.
+- [x] Build și WPCS; PHPUnit **61 teste / 436 aserțiuni**; integrare **279 verificări**; Playwright **24/24 teste** trecute, inclusiv poziționare, Tab, livrare, portofele și cele patru comparații vizuale existente.
+- [x] Theme/Core **1.1.51** instalate și verificate pe live la **390/768/1024/1440 px**, fără overflow: contact verificat → Express Checkout → adresă. Cardul în română, Apple Pay și Google Pay se afișează; consola fără erori.
+- [x] Backup privat, **169 fișiere** conforme cu ZIP-urile și setări comerciale/Guard neschimbate; un singur e-mail de verificare către destinatarul autorizat. Nicio comandă sau plată plasată; coșul readus la gol. README, raport și ambele arhive versionate generate.
+
+Raport: [poziția Express Checkout 1.1.51](docs/checkout-express-1.1.51.md).
 
 ## Trimui Brick, ordine produse și portofele Stripe · 1.1.50
 

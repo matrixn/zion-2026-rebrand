@@ -2611,6 +2611,14 @@ body:has(.zion-product-page--sticky) {
 .zion-checkout .wc-block-components-checkout-step__heading { margin-block-end: 1rem; }
 .zion-checkout .wc-block-components-checkout-step__title { color: var(--checkout-ink); font-size: clamp(1.1rem, 1.7vw, 1.4rem); font-weight: 600; letter-spacing: -.02em; }
 .zion-checkout .wc-block-components-checkout-step__description { color: var(--checkout-muted); font-size: .9rem; }
+/* WooCommerce can append its required express block during hydration. Keep the
+   verified contact step first without reparenting live payment iframes. */
+.zion-checkout .wc-block-checkout__form {
+  display: flex; flex-direction: column; align-items: stretch; reading-flow: flex-visual;
+}
+.zion-checkout .wc-block-checkout__form > .wp-block-woocommerce-checkout-contact-information-block { order: -2; }
+.zion-checkout .wc-block-checkout__form > .wp-block-woocommerce-checkout-express-payment-block,
+.zion-checkout .wc-block-checkout__form > :has(> .wc-block-components-express-payment--checkout) { order: -1; }
 .zion-checkout .wc-block-checkout__main .wc-block-components-form .wc-block-components-text-input input,
 .zion-checkout .wc-block-components-combobox .components-combobox-control__input,
 .zion-checkout .wc-block-components-textarea,
